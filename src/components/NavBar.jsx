@@ -37,6 +37,10 @@ function NavBar() {
             <a className="nav-link" href="/search">
               Search Mission
             </a>
+
+            <a className="nav-link" href="/delete">
+              Delete Mission
+            </a>
           </div>
         </div>
       </div>
